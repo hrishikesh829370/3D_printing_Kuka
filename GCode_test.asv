@@ -1,0 +1,2 @@
+filepath = '/home/rishi/Downloads/3D/model_1.gcode';
+gCodeReader(filepath, 0.5, 0.5, 1, 1)
